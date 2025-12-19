@@ -42,10 +42,10 @@ cd homework-workflow-Python-
 ```
 
 ### Step 2: Switch to the Feature Branch
-The homework logic is isolated in the feature branch `feature/homework-task`.
+The homework logic is isolated in the feature branch `feature/final-submission`.
 
 ```bash
-git checkout feature/homework-task
+git checkout feature/final-submission
 ```
 
 ### Step 3: Run the Workflow
